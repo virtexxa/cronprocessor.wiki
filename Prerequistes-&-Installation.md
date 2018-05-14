@@ -25,7 +25,14 @@ Now open
 
 `./inc/settings.pm`
 
-and configure the parameter in the config section you see.
+and configure the parameters in the config section you see.
+
+Point your browser to 
+
+https://<your_domain>/<your_install_directory>/cron_viewer
+
+and you should see the Cronjobs web interface. Currently there are no jobs in there. 
+Proceed with the configuration
 
 
 
