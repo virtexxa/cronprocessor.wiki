@@ -9,10 +9,10 @@ Checkout the repository to a directory of the document root of your webserver. T
 
 Example for an apache config:
 
-`         <Directory /var/www/html/cronprocessor>`
-`                Options -Indexes +ExecCGI`
-`                SetHandler cgi-script`
-`         </Directory>`
+    <Directory /var/www/html/cronprocessor>
+        Options -Indexes +ExecCGI
+        SetHandler cgi-script
+    </Directory>
  
 
 After you checked out the repository on your server where you want to run the cron processor, create a database on your mysql server and create the database structure first:
